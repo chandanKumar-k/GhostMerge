@@ -1,0 +1,34 @@
+[
+  {
+    "repository": "checkout-service",
+    "tested": 64,
+    "failures": 5,
+    "prior": 0,
+    "first_five": 1,
+    "ranked_five": 5
+  },
+  {
+    "repository": "quota-service",
+    "tested": 48,
+    "failures": 3,
+    "prior": 0,
+    "first_five": 0,
+    "ranked_five": 3
+  },
+  {
+    "repository": "shipping-service",
+    "tested": 40,
+    "failures": 0,
+    "prior": 0,
+    "first_five": 0,
+    "ranked_five": 0
+  },
+  {
+    "repository": "grid-capacity",
+    "tested": 8,
+    "failures": 6,
+    "prior": 0,
+    "first_five": 3,
+    "ranked_five": 4
+  }
+]

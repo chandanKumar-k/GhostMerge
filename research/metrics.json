@@ -1,0 +1,17 @@
+{
+  "sklearn": "1.8.0",
+  "training": 24000,
+  "validation": 6400,
+  "validation_positives": 1016,
+  "roc_auc": 0.947,
+  "average_precision": 0.6591,
+  "groups": 200,
+  "tests_per_group": 32,
+  "budget": 5,
+  "additive_hits": 477,
+  "additive_groups": 103,
+  "ranked_hits": 468,
+  "original_hits": 154,
+  "ranked_groups": 103,
+  "original_groups": 81
+}

@@ -1,0 +1,39 @@
+{
+  "target": "service:total",
+  "unit": "₹",
+  "grid": {
+    "subtotal": [
+      100,
+      105,
+      110,
+      115,
+      120,
+      125,
+      140,
+      150,
+      175,
+      200,
+      250,
+      300,
+      400,
+      500,
+      750,
+      1000
+    ],
+    "member": [
+      false,
+      true
+    ],
+    "coupon": [
+      false,
+      true
+    ]
+  },
+  "min": 0,
+  "language": "javascript",
+  "parameters": [
+    "subtotal",
+    "member",
+    "coupon"
+  ]
+}
