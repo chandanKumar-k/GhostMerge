@@ -1,0 +1,274 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "GhostMerge - Start dashboard",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "start.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PYTHONUTF8": "1"
+        }
+      },
+      "windows": {
+        "command": "python"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "GhostMerge - Check environment",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "doctor.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PYTHONUTF8": "1"
+        }
+      },
+      "windows": {
+        "command": "python"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "GhostMerge - Run all tests",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PYTHONUTF8": "1"
+        }
+      },
+      "windows": {
+        "command": "python"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "GhostMerge - Export HTML and JSON",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "ghostmerge",
+        "demo",
+        "--scenario",
+        "all",
+        "--report",
+        "results.html",
+        "--json",
+        "evidence.json"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PYTHONUTF8": "1"
+        }
+      },
+      "windows": {
+        "command": "python"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "GhostMerge - Run configured project",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "ghostmerge",
+        "workspace",
+        "--report",
+        "review.html",
+        "--json",
+        "evidence.json"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PYTHONUTF8": "1"
+        }
+      },
+      "windows": {
+        "command": "python"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "GhostMerge - Evaluate detectors",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "research.evaluate"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PYTHONUTF8": "1"
+        }
+      },
+      "windows": {
+        "command": "python"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "GhostMerge - Run advanced search",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "ghostmerge",
+        "demo",
+        "--search",
+        "subtotal",
+        "--report",
+        "search.html"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PYTHONUTF8": "1"
+        }
+      },
+      "windows": {
+        "command": "python"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "GhostMerge - Create python practice repo",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "ghostmerge",
+        "practice",
+        "python"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PYTHONUTF8": "1"
+        }
+      },
+      "windows": {
+        "command": "python"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "GhostMerge - Create javascript practice repo",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "ghostmerge",
+        "practice",
+        "javascript"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PYTHONUTF8": "1"
+        }
+      },
+      "windows": {
+        "command": "python"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "GhostMerge - Create java practice repo",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "-m",
+        "ghostmerge",
+        "practice",
+        "java"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PYTHONUTF8": "1"
+        }
+      },
+      "windows": {
+        "command": "python"
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "clear": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
