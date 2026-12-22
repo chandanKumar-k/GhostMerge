@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+practice/
+results.html
+evidence.json
+review.html
+search.html
+.local/
+project.local.json

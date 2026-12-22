@@ -1,0 +1,2 @@
+# The application and all Python tests require only Python 3.10+ and Git.
+# No pip installs are needed. Retraining alone uses research/requirements.txt.

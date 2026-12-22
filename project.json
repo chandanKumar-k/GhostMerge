@@ -1,0 +1,12 @@
+{
+  "enabled": false,
+  "repository": "practice/checkout-python",
+  "left": "sale",
+  "right": "coupon",
+  "fix": "candidate",
+  "contract": "practice/checkout-python/contract.json",
+  "runner": "local",
+  "trustLocal": false,
+  "explore": "subtotal",
+  "budget": null
+}
