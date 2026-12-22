@@ -1,0 +1,84 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "GhostMerge | Start dashboard",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/start.py",
+      "cwd": "${workspaceFolder}",
+      "args": [],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUTF8": "1"
+      },
+      "subProcess": false
+    },
+    {
+      "name": "GhostMerge | Dashboard without browser",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/start.py",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "--no-browser"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUTF8": "1"
+      },
+      "subProcess": false
+    },
+    {
+      "name": "GhostMerge | Check environment",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/doctor.py",
+      "cwd": "${workspaceFolder}",
+      "args": [],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUTF8": "1"
+      },
+      "subProcess": false
+    },
+    {
+      "name": "GhostMerge | Checkout with five tests",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_cli.py",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "demo",
+        "--budget",
+        "5"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUTF8": "1"
+      },
+      "subProcess": false
+    },
+    {
+      "name": "GhostMerge | Practice repository",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_cli.py",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "practice",
+        "python"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYTHONUTF8": "1"
+      },
+      "subProcess": false
+    }
+  ]
+}
